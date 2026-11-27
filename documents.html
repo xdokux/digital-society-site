@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documents — A Digital Society</title>
+  <meta name="description" content="Read the current working drafts: the Founder’s Declaration and project overview, the Foundational Principles, and the Constitution Working Draft. All are unratified.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var stored = localStorage.getItem("theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="A Digital Society — home">
+        <span class="brand-name">A Digital Society</span>
+        <span class="brand-sub">Project in development</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="principles.html">Principles</a>
+        <a href="governance.html">Governance</a>
+        <a href="documents.html" aria-current="page">Documents</a>
+        <a href="participation.html">Follow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Documents</p>
+        <h1>The drafts, openly available.</h1>
+        <p class="hero-lead">Read the current working drafts. Every governance document is unratified and subject to change.</p>
+        <div class="status-row" aria-label="Document status">
+          <span class="chip chip--warm">Working drafts</span>
+          <span class="chip">Not ratified</span>
+          <span class="chip">Three core documents</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="core-documents">
+      <div class="container">
+        <h2 id="core-documents" class="visually-hidden">Core documents</h2>
+
+        <div class="notice notice--draft">
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <p><strong>These are working drafts.</strong> They are not ratified law, and no citizen body currently exists to ratify them. The constitution in particular is a consolidated proposal, not a final legal text.</p>
+        </div>
+
+        <div class="doc-list">
+          <article class="doc-card">
+            <div>
+              <p class="section-kicker">01 · Founding statement</p>
+              <h2>Project Overview &amp; Founder’s Declaration</h2>
+              <p>The founding statement: why the project exists, what it hopes to build, the founder’s intended role, and what it does not promise. It also describes the project’s realistic early-stage scope.</p>
+            </div>
+            <div class="doc-card-actions">
+              <a class="button button--primary" href="documents/founders-declaration.html">Read</a>
+              <a class="button button--ghost" href="documents/source/founders-declaration.md" download>Markdown</a>
+            </div>
+          </article>
+
+          <article class="doc-card">
+            <div>
+              <p class="section-kicker">02 · Principles</p>
+              <h2>Foundational Principles</h2>
+              <p>Nine proposed principles covering human dignity, individual liberty, community, secular governance, equal civic standing, technological progress, and lawful operation.</p>
+            </div>
+            <div class="doc-card-actions">
+              <a class="button button--primary" href="documents/foundational-principles.html">Read</a>
+              <a class="button button--ghost" href="documents/source/foundational-principles.md" download>Markdown</a>
+            </div>
+          </article>
+
+          <article class="doc-card">
+            <div>
+              <p class="section-kicker">03 · Constitutional framework</p>
+              <h2>Constitution Working Draft</h2>
+              <p>The consolidated 16-article framework, including the Patriarch, Central Council, citizen referendums, constitutional judiciary, emergency powers, moderation, treasury, and ratification.</p>
+            </div>
+            <div class="doc-card-actions">
+              <a class="button button--primary" href="documents/constitution-working-draft.html">Read</a>
+              <a class="button button--ghost" href="documents/source/constitution-working-draft.md" download>Markdown</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="status-labels">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">How to read the drafts</p>
+            <h2 id="status-labels">Status labels</h2>
+            <p>The source documents use labels to distinguish founder decisions from suggestions and open questions.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <span class="card-label">Founder-selected</span>
+            <h3>Explicitly chosen or stated</h3>
+            <p>The founder has explicitly chosen or stated this position. It should not be silently rewritten or weakened.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Working formulation</span>
+            <h3>Drafted from selected preferences</h3>
+            <p>A concise drafting of selected preferences, still subject to founder review.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Proposal only</span>
+            <h3>Suggested, not accepted</h3>
+            <p>An idea raised in discussion but not accepted as a final decision.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Open</span>
+            <h3>No decision yet</h3>
+            <p>No decision has been made. The public pages identify the most significant open questions.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Risk / contradiction</span>
+            <h3>Selected preferences may conflict</h3>
+            <p>Two selected preferences may conflict or require safeguards. These tensions are recorded openly rather than hidden.</p>
+          </div>
+          <div class="card card--warm">
+            <span class="card-label">Public label</span>
+            <h3>“Working draft” / “not ratified”</h3>
+            <p>This website uses simpler public labels. They do not change the status of any founder-selected position in the source documents.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="scope">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Scope</p>
+            <h2 id="scope">What is published here</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="callout">
+            <h3>Three core documents</h3>
+            <p class="mb-0">This first public release publishes the founding statement, the principles, and the constitution working draft. Each is available as a readable HTML page and as its original Markdown source.</p>
+          </div>
+          <div class="callout callout--warm">
+            <h3>Other working notes</h3>
+            <p class="mb-0">The internal decisions register and other working notes remain internal while they are refined. The <a href="governance.html">governance page</a> summarizes the proposed institutions, the open questions, and the known tensions.</p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button--primary" href="governance.html">Read the governance summary</a>
+          <a class="button button--ghost" href="participation.html">How to follow the project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">A Digital Society</p>
+        <p>A voluntary, strictly online community project. No official name has been chosen. “A Digital Society” is a descriptive placeholder.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="governance.html">Governance</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="participation.html">Follow</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Status</p>
+        <p>Founder-led concept. Not launched. Constitution unratified. No membership body, services, or territory.</p>
+        <p>No tracking. No accounts. No payments.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>2026 · Draft public presence</p>
+      <p>Documents are working drafts, not ratified law.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

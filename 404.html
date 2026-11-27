@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found — A Digital Society</title>
+  <meta name="description" content="The page you requested was not found. Return to the project home page or read the working documents.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var stored = localStorage.getItem("theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="A Digital Society — home">
+        <span class="brand-name">A Digital Society</span>
+        <span class="brand-sub">Project in development</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="principles.html">Principles</a>
+        <a href="governance.html">Governance</a>
+        <a href="documents.html">Documents</a>
+        <a href="participation.html">Follow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">404</p>
+        <h1>Page not found.</h1>
+        <p class="hero-lead">The page you requested does not exist, or it may have moved while the site is being prepared.</p>
+        <div class="hero-actions">
+          <a class="button button--primary" href="index.html">Return home</a>
+          <a class="button button--ghost" href="documents.html">Read the documents</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="help">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Where to go</p>
+            <h2 id="help">Useful pages</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <h3>About the project</h3>
+            <p>The founding vision, current stage, and the project’s stated limits.</p>
+            <a class="card-link" href="about.html">About →</a>
+          </div>
+          <div class="card">
+            <h3>Governance summary</h3>
+            <p>The proposed institutions, open questions, and recorded tensions.</p>
+            <a class="card-link" href="governance.html">Governance →</a>
+          </div>
+          <div class="card">
+            <h3>Documents</h3>
+            <p>The Founder’s Declaration, Foundational Principles, and Constitution Working Draft.</p>
+            <a class="card-link" href="documents.html">Documents →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">A Digital Society</p>
+        <p>A voluntary, strictly online community project. No official name has been chosen. “A Digital Society” is a descriptive placeholder.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="governance.html">Governance</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="participation.html">Follow</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Status</p>
+        <p>Founder-led concept. Not launched. Constitution unratified. No membership body, services, or territory.</p>
+        <p>No tracking. No accounts. No payments.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>2026 · Draft public presence</p>
+      <p>Documents are working drafts, not ratified law.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

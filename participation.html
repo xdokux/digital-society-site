@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Follow the Project — A Digital Society</title>
+  <meta name="description" content="There is no sign-up, mailing list, contact form, or membership application yet. This page explains what exists now, what does not, and how privacy is handled.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var stored = localStorage.getItem("theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="A Digital Society — home">
+        <span class="brand-name">A Digital Society</span>
+        <span class="brand-sub">Project in development</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="principles.html">Principles</a>
+        <a href="governance.html">Governance</a>
+        <a href="documents.html">Documents</a>
+        <a href="participation.html" aria-current="page">Follow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Follow the project</p>
+        <h1>No sign-up yet.</h1>
+        <p class="hero-lead">The project is not yet accepting memberships, applications, or registrations. This page explains what exists now, what does not, and why.</p>
+        <div class="status-row" aria-label="Participation status">
+          <span class="chip chip--warm">No accounts</span>
+          <span class="chip">No mailing list</span>
+          <span class="chip">No contact form</span>
+          <span class="chip">No data collection</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="exists">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Current status</p>
+            <h2 id="exists">What exists now</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <span class="card-label">Public presence</span>
+            <h3>This website</h3>
+            <p>A clear overview of the project, its current stage, and its stated limits. It is an informational site, not a platform.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Documents</span>
+            <h3>Three working drafts</h3>
+            <p>The Founder’s Declaration and project overview, the Foundational Principles, and the Constitution Working Draft.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Explanation</span>
+            <h3>A governance summary</h3>
+            <p>A plain-language account of the proposed institutions, the open questions, and the tensions recorded in the draft.</p>
+          </div>
+        </div>
+
+        <p class="muted mt-2">That is the current public presence. The project has not launched, and there is no membership body to join.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="not-exists">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Limits</p>
+            <h2 id="not-exists">What does not exist yet</h2>
+            <p>These are not hidden behind a waiting list. They simply do not exist.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <ul class="clean-list clean-list--x">
+            <li>No user accounts or login system.</li>
+            <li>No mailing list or newsletter.</li>
+            <li>No contact form or published contact address.</li>
+            <li>No membership applications or citizenship process.</li>
+            <li>No payments, donations, subscriptions, or paid services.</li>
+          </ul>
+          <ul class="clean-list clean-list--x">
+            <li>No citizen body, council, judiciary, departments, or public services.</li>
+            <li>No legal entity or selected jurisdiction.</li>
+            <li>No token, internal currency, or investment offering.</li>
+            <li>No launch date or service timeline.</li>
+            <li>No promise of housing, healthcare, income, employment, or other material benefits.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Why</p>
+            <h2 id="why">Why there is no sign-up form</h2>
+          </div>
+        </div>
+
+        <div class="callout callout--warm">
+          <p>Collecting personal data requires a defined purpose, a lawful basis, retention and deletion rules, access controls, and a clear privacy notice. The founder has not approved those arrangements.</p>
+          <p class="mb-0">Adding a form before those decisions would be premature. A sign-up box is not a neutral feature; it creates obligations and risks for the people who use it.</p>
+        </div>
+
+        <div class="grid grid--2 mt-2">
+          <div class="card">
+            <h3>No membership application</h3>
+            <p>The citizenship pathway is a proposal, not an operating process. Eligibility criteria, evaluation, probation, appeals, and decision-makers remain undecided.</p>
+          </div>
+          <div class="card">
+            <h3>No payments or donations</h3>
+            <p>No payment processor, bank account, legal entity, or financial arrangement has been selected. The site does not accept money or promise financial returns.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="privacy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Privacy</p>
+            <h2 id="privacy">How this site handles data</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>This is a static website. It has no backend, database, user accounts, comments, or forms. It does not ask visitors for names, email addresses, or other personal information.</p>
+            <p>The site does not include analytics, advertising trackers, or third-party scripts. It does not set cookies.</p>
+            <p>Your light or dark theme preference is stored locally in your browser using <code>localStorage</code>. It is not sent to the project. You can clear it by clearing your browser’s site data.</p>
+          </div>
+          <div class="callout">
+            <h3>Hosting</h3>
+            <p class="mb-0">As with any website, the hosting provider may process standard technical request data to serve pages and protect the service. The project does not add tracking or use visitor data for advertising or profiling. If hosting or data practices change, this page should be updated before the change takes effect.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="next">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Next</p>
+            <h2 id="next">What happens next</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>A safe following channel will be considered when the founder has approved the method, its purpose, the data involved, and the privacy terms. No timeline is promised.</p>
+            <p>If the founder has given you a direct channel for collaboration, use that channel. This site does not publish contact details because none have been approved.</p>
+          </div>
+          <div class="callout callout--warm">
+            <h3>A preference for clarity</h3>
+            <p class="mb-0">The project would rather be clear than appear further along than it is. A small, honest public presence is more useful than a polished sign-up page that implies a community already exists.</p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button--primary" href="documents.html">Read the working drafts</a>
+          <a class="button button--ghost" href="index.html">Return home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">A Digital Society</p>
+        <p>A voluntary, strictly online community project. No official name has been chosen. “A Digital Society” is a descriptive placeholder.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="governance.html">Governance</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="participation.html">Follow</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Status</p>
+        <p>Founder-led concept. Not launched. Constitution unratified. No membership body, services, or territory.</p>
+        <p>No tracking. No accounts. No payments.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>2026 · Draft public presence</p>
+      <p>Documents are working drafts, not ratified law.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

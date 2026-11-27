@@ -1,0 +1,9 @@
+# Local handoff bundle — not part of the website
+digital_society_agent_handoff_bundle.zip
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+
+# Optional local tooling
+node_modules/

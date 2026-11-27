@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About the Project — A Digital Society</title>
+  <meta name="description" content="An early-stage, founder-led concept for a voluntary, strictly online digital society. No territory, no sovereignty claim, and no operational institutions yet.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var stored = localStorage.getItem("theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="A Digital Society — home">
+        <span class="brand-name">A Digital Society</span>
+        <span class="brand-sub">Project in development</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="principles.html">Principles</a>
+        <a href="governance.html">Governance</a>
+        <a href="documents.html">Documents</a>
+        <a href="participation.html">Follow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">About</p>
+        <h1>An early-stage project, described honestly.</h1>
+        <p class="hero-lead">The project is a founder-led concept for a voluntary, strictly online community. It is not yet a launched organization, and it does not claim to be a state.</p>
+        <div class="status-row" aria-label="Project status">
+          <span class="chip chip--accent">Founder-planning stage</span>
+          <span class="chip">Strictly online</span>
+          <span class="chip">No legal entity selected</span>
+          <span class="chip chip--warm">Institutions are conceptual</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Purpose</p>
+            <h2 id="why">Why this exists</h2>
+          </div>
+        </div>
+
+        <div class="callout callout--warm">
+          <p><strong>“This project begins with the belief that a society is shaped by the people who participate in it: by how they treat one another, what they build together, and the principles they choose to uphold.”</strong></p>
+          <p class="mb-0">— From the Founder’s Declaration</p>
+        </div>
+
+        <div class="grid grid--2 mt-2">
+          <div class="card">
+            <span class="card-label">The ambition</span>
+            <h3>A functioning internet-native community.</h3>
+            <p>The long-term ambition is a community with a shared identity, institutions, civic participation, culture, and eventually sustainable digital infrastructure.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">The current reality</span>
+            <h3>A concept and a set of drafts.</h3>
+            <p>The founder is the only person currently developing the concept. There is no council, judiciary, department, citizen body, membership program, or service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="vision">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Founding vision</p>
+            <h2 id="vision">What the project is trying to become</h2>
+            <p>These are intentions, not achievements. They describe the direction of the project, not services that exist today.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <span class="card-label">Community-centered</span>
+            <h3>Companionship and mutual support</h3>
+            <p>Meaningful relationships, cooperation, and mutual assistance are intended to be central to the community.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Humanist</span>
+            <h3>Equal human worth</h3>
+            <p>Every person has equal human worth and should be treated with dignity. Status and wealth should not determine civic worth.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Futuristic</span>
+            <h3>Technology in service of people</h3>
+            <p>Technology, scientific progress, and AI are embraced as tools for human advancement, not as substitutes for human relationships.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Individualist in rights</span>
+            <h3>Personal autonomy</h3>
+            <p>Members would retain freedom of conscience, personal autonomy, and room to develop their own identities and ways of life.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Secular in governance</span>
+            <h3>No religious privilege</h3>
+            <p>No religion or nonreligious worldview is intended to receive governmental authority or institutional favoritism.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Participatory</span>
+            <h3>An equal voice in major decisions</h3>
+            <p>Citizens are intended to have an equal voice in major collective decisions, subject to the constitutional structure.</p>
+          </div>
+        </div>
+
+        <p class="muted small mt-2">The vision also describes the project as voluntary and digital: participation would take place online, and the project does not claim physical territory or sovereign statehood.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stage">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Current stage</p>
+            <h2 id="stage">What exists now</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <span class="card-label">Status</span>
+            <h3>Founder-planning stage</h3>
+            <p>The founder is developing the concept, principles, and constitutional framework. This is the earliest stage of the project.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Nature</span>
+            <h3>Voluntary and online</h3>
+            <p>The project is intended as a voluntary, strictly online association. It claims no physical territory or sovereign status.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Identity</span>
+            <h3>No official name</h3>
+            <p>No name, acronym, flag, logo, domain, currency, or formal legal entity has been selected.</p>
+          </div>
+        </div>
+
+        <p class="muted mt-2">The project has not launched. No membership body exists. No public services, benefits, or institutions are operational.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="founder-role">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Founder’s role</p>
+            <h2 id="founder-role">A permanent office, stated plainly</h2>
+          </div>
+        </div>
+
+        <div class="callout callout--warm">
+          <p>The founder intends to hold a permanent office provisionally titled <strong>Patriarch</strong>. This is a constitutional design choice, not a claim that the founder has greater human worth than any citizen.</p>
+          <p>The intended system also includes elected institutions and direct citizen participation. The working draft combines democratic participation with permanently entrenched founder authority. That arrangement should be described accurately, not presented as ordinary ceremonial symbolism.</p>
+          <p class="mb-0"><a href="governance.html">Read the governance summary</a> for the selected powers, limits, and unresolved questions.</p>
+        </div>
+
+        <p class="muted small mt-2">The title “Patriarch” is provisional terminology. It is not intended to imply religious rule or a sovereign monarchy. Governance is intended to be institutionally secular.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="online-only">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Scope</p>
+            <h2 id="online-only">Online-only by design</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>The project is an online organization, not a sovereign state. It does not claim physical territory, national borders, legal jurisdiction over people, or the powers of a nation-state.</p>
+            <p>Its operators and participants would remain subject to applicable laws and obligations in the jurisdictions where they act. The project does not present itself as a substitute for any legal system.</p>
+          </div>
+          <div class="callout">
+            <h3>What “digital society” means here</h3>
+            <p class="mb-0">It describes an internet-native community project with shared identity, civic participation, and proposed institutions. It does not mean a country, a government-in-exile, a micronation, or a territorial claim.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="not-promised">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Limits</p>
+            <h2 id="not-promised">What the project does not promise</h2>
+            <p>Ambition is not the same as a promise. These limits are part of the project’s public position.</p>
+          </div>
+        </div>
+
+        <ul class="clean-list clean-list--x">
+          <li>No housing, healthcare, food, income, employment, or other material benefits are currently provided or promised.</li>
+          <li>No membership numbers, public support, or electoral mandate are claimed.</li>
+          <li>No legal recognition, sovereignty, statehood, or territorial authority is claimed.</li>
+          <li>No ratified constitution, active council, judiciary, departments, or public services exist.</li>
+          <li>No launch date, service timeline, or financial return is promised.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="words">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Language</p>
+            <h2 id="words">A note on words</h2>
+          </div>
+        </div>
+
+        <p class="measure-wide">Terms such as “citizen,” “council,” “judiciary,” “department,” and “Patriarch” describe intended structures in the working draft. They do not describe existing bodies or offices. Where the project refers to “citizens,” it means future participants in a proposed system, not a current membership.</p>
+        <p class="measure-wide">The project has no official name. “A Digital Society” is a descriptive phrase used for this draft website. It is not a chosen name, acronym, or brand.</p>
+
+        <div class="hero-actions">
+          <a class="button button--primary" href="documents.html">Read the working documents</a>
+          <a class="button button--ghost" href="governance.html">Understand the proposed governance</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">A Digital Society</p>
+        <p>A voluntary, strictly online community project. No official name has been chosen. “A Digital Society” is a descriptive placeholder.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="governance.html">Governance</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="participation.html">Follow</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Status</p>
+        <p>Founder-led concept. Not launched. Constitution unratified. No membership body, services, or territory.</p>
+        <p>No tracking. No accounts. No payments.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>2026 · Draft public presence</p>
+      <p>Documents are working drafts, not ratified law.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

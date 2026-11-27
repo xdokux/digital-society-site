@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Governance and Institutions — A Digital Society</title>
+  <meta name="description" content="A plain-language summary of the proposed governance model: the Patriarch, Central Council, citizen referendums, judiciary, emergency powers, moderation, and treasury. A working draft, not ratified.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var stored = localStorage.getItem("theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="A Digital Society — home">
+        <span class="brand-name">A Digital Society</span>
+        <span class="brand-sub">Project in development</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="principles.html">Principles</a>
+        <a href="governance.html" aria-current="page">Governance</a>
+        <a href="documents.html">Documents</a>
+        <a href="participation.html">Follow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Governance</p>
+        <h1>A draft model, with the hard parts visible.</h1>
+        <p class="hero-lead">The working draft combines democratic participation with a permanent founding office. It is not ratified, and no institutions currently exist.</p>
+        <div class="status-row" aria-label="Document status">
+          <span class="chip chip--warm">Working draft</span>
+          <span class="chip">Not ratified</span>
+          <span class="chip">Institutions conceptual</span>
+          <span class="chip">Powers unresolved</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="summary">
+      <div class="container">
+        <div class="notice notice--draft">
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <p><strong>Working draft — not ratified.</strong> No citizen body currently exists to ratify this framework. This page summarizes the proposal; the full draft constitution is the authoritative text.</p>
+        </div>
+
+        <p class="measure-wide">This page explains the proposed model in plain language. It does not claim that any office, council, court, department, or citizen body exists. Where the draft uses the language of government, it describes a voluntary online organization — not a sovereign state.</p>
+
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">At a glance</p>
+            <h2 id="summary">The proposed model</h2>
+          </div>
+        </div>
+
+        <details class="toc" open>
+          <summary>On this page</summary>
+          <ol>
+            <li><a href="#patriarch">The Patriarch</a></li>
+            <li><a href="#council">The Central Council</a></li>
+            <li><a href="#citizens">Referendums and equal votes</a></li>
+            <li><a href="#judiciary">The judiciary</a></li>
+            <li><a href="#emergency">Emergency powers</a></li>
+            <li><a href="#moderation-treasury">Moderation and treasury</a></li>
+            <li><a href="#undecided">What is not decided</a></li>
+            <li><a href="#tensions">Known tensions</a></li>
+            <li><a href="#not-this">What this page is not</a></li>
+          </ol>
+        </details>
+
+        <div class="institution-grid mt-2">
+          <div class="institution">
+            <span class="tag">Proposed office</span>
+            <h3>Patriarch</h3>
+            <p>A permanent founding office. Irremovable through ordinary election, referendum, or judicial proceedings, but bound by fundamental constitutional rights.</p>
+          </div>
+          <div class="institution">
+            <span class="tag">Proposed body</span>
+            <h3>Central Council</h3>
+            <p>An intended elected council, initially founder-appointed, that administers ordinary functions and implements valid citizen decisions.</p>
+          </div>
+          <div class="institution">
+            <span class="tag">Intended participants</span>
+            <h3>Citizens</h3>
+            <p>Future participants with equal voting weight on major decisions, recall powers, and the ability to initiate referendums. No citizen body exists yet.</p>
+          </div>
+          <div class="institution">
+            <span class="tag">Proposed body</span>
+            <h3>Constitutional judiciary</h3>
+            <p>An intended reviewer of constitutional matters and emergency oversight, described as council-supervised with safeguards against political interference.</p>
+          </div>
+          <div class="institution">
+            <span class="tag">Proposed functions</span>
+            <h3>Departments</h3>
+            <p>Functional areas such as technology, education, finance, community operations, administration, and external relations. None are established offices.</p>
+          </div>
+          <div class="institution">
+            <span class="tag">Proposed groups</span>
+            <h3>Local communities</h3>
+            <p>Groups that may set additional rules and appoint moderators within constitutional limits. None are currently operating.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="patriarch">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">The founding office</p>
+            <h2 id="patriarch">The Patriarch</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>The founder intends to hold a permanent office provisionally titled <strong>Patriarch</strong>. This is a constitutional design choice, not a claim that the founder has greater human worth than any citizen.</p>
+            <p>Under the working draft, the Patriarch:</p>
+            <ul>
+              <li>cannot be removed through ordinary election, referendum, or judicial proceedings;</li>
+              <li>cannot override fundamental constitutional rights;</li>
+              <li>retains permanent authority to appoint council members, intended to be exercised rarely and to safeguard foundational principles;</li>
+              <li>may dismiss an individual council member with a public written explanation, with the vacancy filled by election;</li>
+              <li>may not dissolve the entire council unilaterally — dissolution requires a proposal by the Patriarch and approval by citizen referendum;</li>
+              <li>may veto an approved constitutional amendment on substantial grounds that it threatens foundational principles, with public written reasons, judicial review, and a citizen referendum challenge;</li>
+              <li>may declare a temporary emergency under Article IX.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="callout callout--warm">
+              <h3>On the title “Patriarch”</h3>
+              <p>The title is provisional terminology. It is not intended to imply religious rule, a sovereign monarchy, or a claim of superior human worth. Governance is intended to be institutionally secular.</p>
+              <p class="mb-0">The title can be explained in governance materials without presenting the office as ceremonial. The draft gives it substantial permanent powers.</p>
+            </div>
+            <div class="callout mt-2">
+              <h3>Why this needs reconciliation</h3>
+              <p class="mb-0">The precise boundaries and reviewability of appointment, dismissal, and veto powers must be reconciled with citizen equality, council elections, judicial safeguards, and freedom of association and political expression. Those questions are not settled.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="council">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">The central body</p>
+            <h2 id="council">The Central Council</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>The intended structure is a small central council supported by specialized departments and appointed experts. The council would administer ordinary functions and implement valid citizen decisions.</p>
+            <p>Council members would serve fixed terms and be subject to citizen recall. The Patriarch may dismiss individual members with a public written explanation; the resulting vacancy would be filled by election. The entire council cannot be dissolved without citizen approval by referendum.</p>
+          </div>
+          <div class="callout">
+            <h3>Initial formation</h3>
+            <p>The initial council is to be formed by the founder selecting prospective citizens, interviewing them, and deciding whom to appoint. After the initial founding period, council membership is intended to be determined through elections.</p>
+            <p class="mb-0">The initial arrangement must be disclosed publicly and must not be described as an election. The conditions and timetable for ending founder appointment remain open.</p>
+          </div>
+        </div>
+
+        <p class="muted small mt-2">Open questions include council size, term length, term limits, candidacy eligibility, nomination and ballot procedures, election security, vacancy rules, recall thresholds, and the transition from founder-appointed to elected membership.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="citizens">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Citizen decision-making</p>
+            <h2 id="citizens">Referendums and equal votes</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>Under the working draft, each citizen would have an equal vote on major decisions. Citizens could initiate referendums independently after meeting a defined level of support; institutional permission would not be required.</p>
+            <p>Valid referendum outcomes would be binding, subject to constitutional review and narrowly defined implementation delays for genuine legal or technical reasons. A council refusal to implement a valid referendum would be a constitutional violation.</p>
+            <p>Disputes between the Patriarch and the council over a matter within their authority would be resolved by binding citizen referendum, subject to fundamental rights and constitutional review.</p>
+          </div>
+          <div class="callout callout--warm">
+            <h3>Who is a citizen?</h3>
+            <p class="mb-0">No citizen body currently exists. The draft describes a proposed pathway involving registration, orientation, application, evaluation, and probationary participation. Eligibility criteria, probation length, decision-makers, appeals, and privacy protections remain open.</p>
+          </div>
+        </div>
+
+        <p class="muted small mt-2">Open questions include which subjects count as major decisions, petition thresholds, signature verification, voting periods, quorum, approval thresholds, accessibility, identity assurance, and secure voting procedures.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judiciary">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Constitutional review</p>
+            <h2 id="judiciary">The judiciary</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>The judiciary would have constitutional jurisdiction, including review of constitutional compliance and emergency powers. It is described as council-supervised with safeguards against political interference.</p>
+            <p>The council would not direct judges in individual cases. Judges are intended to have protected tenure, adequate resources, and authority to issue public decisions. The council would nominate the chief judge; sitting judges would evaluate the nominee; citizens would confirm the appointment. Other judges would follow the same process.</p>
+            <p>Citizens and residents could access the constitutional judicial process; visitors could not. Individual cases would not be decided by popular vote.</p>
+          </div>
+          <div>
+            <div class="callout">
+              <h3>Constitutional matters only</h3>
+              <p class="mb-0">The judiciary’s jurisdiction is constitutional matters only — not private, civil, disciplinary, or criminal disputes. Ordinary community disputes are intended to proceed through mediation and then independent arbitration.</p>
+            </div>
+            <div class="callout callout--warm mt-2">
+              <h3>An unresolved bootstrap</h3>
+              <p class="mb-0">The process for constituting the first judiciary is not specified. The draft says sitting judges evaluate a chief-judge nominee, but there are no sitting judges at founding.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="muted small mt-2">Open questions include judicial terms, removal standards, recusal, procedure, remedies, and how judicial independence is protected when the Patriarch has appointment authority over council members.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="emergency">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Continuity</p>
+            <h2 id="emergency">Emergency powers</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <p>The Patriarch may declare an emergency unilaterally in response to a serious threat. The initial authorization lasts no more than 48 hours. An extension requires independent judicial approval, with documented reasons explaining why the threat persists and why ordinary powers are insufficient.</p>
+            <p>Citizens may initiate an expedited referendum to terminate an active emergency. The council may take immediate operational protective measures but cannot formally declare an emergency.</p>
+            <p>If the Patriarch is temporarily incapacitated, the central council temporarily assumes emergency authority. If the council cannot function, the constitutional judiciary appoints a temporary emergency administrator from any qualified citizen.</p>
+          </div>
+          <div>
+            <div class="callout">
+              <h3>The administrator’s limits</h3>
+              <p class="mb-0">The administrator’s authority is strictly limited to emergency response and continuity. The administrator cannot legislate, set ordinary policy, alter constitutional arrangements, or exercise ordinary council powers. The judiciary directly supervises the administrator, and temporary directives are subject to judicial review.</p>
+            </div>
+            <div class="callout callout--warm mt-2">
+              <h3>Selected transparency, flagged tension</h3>
+              <p class="mb-0">Every emergency directive must be published immediately, without exception. This was explicitly selected. It may expose sensitive security information, so it is flagged for explicit review rather than silently weakened.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="muted small mt-2">Open questions include whether directives take effect immediately pending automatic review or require approval first; renewal duration and any absolute maximum; how incapacity is determined; how council inability to function is established; and how an administrator’s appointment ends. Citizens cannot directly petition for review of an individual directive under the current design; the judiciary may initiate review independently.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="moderation-treasury">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Administration</p>
+            <h2 id="moderation-treasury">Moderation and treasury</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <span class="card-label">Community moderation</span>
+            <h3>A hybrid model</h3>
+            <p>A central department would set minimum community standards, handle serious cross-community misconduct, and hear appeals within its remit. Local communities could set additional rules and appoint moderators, provided local rules do not violate constitutional rights or central minimum standards.</p>
+            <p class="mt-2">The Patriarch would appoint the head of the central moderation department. Dismissal would require the Patriarch’s proposal and central council approval, documented grounds, and a right to respond.</p>
+            <p class="mt-2">The actual moderation code, evidence standards, sanctions, appeal deadlines, privacy protections, and separation between moderation and constitutional adjudication remain to be written.</p>
+          </div>
+          <div class="card">
+            <span class="card-label">Treasury and finance</span>
+            <h3>A hybrid treasury</h3>
+            <p>The council would administer routine finances; citizens would approve major and annual budgets and expenditures. Public financial information would be transparent, with narrow exceptions for legitimate privacy or security reasons.</p>
+            <p class="mt-2">Compensation is also hybrid: roles may initially be voluntary, with compensation introduced when financially sustainable. Public salaries and compensation would be disclosed, and officials could not approve their own compensation.</p>
+            <p class="mt-2">Wealth and donations would not confer political power. Budget thresholds, accounting standards, independent audits, conflict-of-interest rules, founder compensation, donor privacy, and separation of organizational and personal funds remain open.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="undecided">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Open questions</p>
+            <h2 id="undecided">What is not decided</h2>
+            <p>These are genuine gaps, not implementation details. They must be resolved before the framework could be considered complete.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <ul class="clean-list">
+            <li>Council size, terms, term limits, election rules, and recall thresholds.</li>
+            <li>The objective transition point from a founder-appointed initial council to an elected council.</li>
+            <li>The scope and limits of the Patriarch’s appointment and dismissal authority.</li>
+            <li>Which subjects count as major decisions requiring citizen votes.</li>
+            <li>Referendum petition thresholds, signature verification, voting periods, quorum, approval thresholds, and secure voting.</li>
+            <li>Amendment petition and approval thresholds, review timelines, and what happens if judicial review and referendum results conflict.</li>
+            <li>Emergency renewal duration, any absolute maximum, and whether directives take effect pending review.</li>
+          </ul>
+          <ul class="clean-list">
+            <li>Who determines Patriarch incapacity and council inability to function.</li>
+            <li>Succession approval, independent verification, and disputed-succession procedures.</li>
+            <li>Judicial terms, removal, recusal, remedies, and independence safeguards.</li>
+            <li>How the first judiciary is constituted.</li>
+            <li>Moderation definitions, evidence standards, sanctions, appeal deadlines, and privacy protections.</li>
+            <li>Treasury audit, budget thresholds, founder compensation, legal form, and jurisdiction.</li>
+            <li>Citizenship eligibility, probation, appeals, revocation, privacy, and resident-versus-citizen rights.</li>
+            <li>The scope of permitted political organization, opposition, and peaceful advocacy.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tensions">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Known tensions</p>
+            <h2 id="tensions">Where the draft pulls against itself</h2>
+            <p>These tensions are recorded openly. They are not resolved by ignoring them.</p>
+          </div>
+        </div>
+
+        <div class="callout callout--warm">
+          <ul class="clean-list clean-list--warm">
+            <li><strong>Citizen equality vs entrenched founder authority.</strong> Citizens have equal votes on major decisions, but the Patriarch is irremovable and retains permanent appointment, dismissal, amendment-veto, and emergency powers. This is not pure direct democracy or unrestricted popular sovereignty.</li>
+            <li><strong>Council elections vs appointment and dismissal.</strong> If the Patriarch can appoint and dismiss elected council members without defined grounds or review, elections and recall may have limited practical effect. The procedures and limits remain to be reconciled.</li>
+            <li><strong>Political organization vs freedom of association.</strong> A previous preference against separate political parties or competing political organizations may conflict with freedom of association and peaceful opposition. The current draft does not resolve the scope.</li>
+            <li><strong>Council-supervised judiciary vs independence.</strong> Council supervision and the Patriarch’s influence over council composition may compromise practical judicial independence without strong safeguards.</li>
+            <li><strong>Emergency publication vs security.</strong> Publishing every directive immediately and without exception could reveal sensitive information. The founder selected this rule; it should be revisited openly if changed.</li>
+            <li><strong>“Stability” vs peaceful criticism.</strong> Any future restriction on conduct described as threatening “stability” must be defined narrowly and objectively. No such provision is currently drafted.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="not-this">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Scope</p>
+            <h2 id="not-this">What this page is not</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <h3>Not ratified law</h3>
+            <p>This is a working draft. It has not been ratified by any citizen body, and no citizen body currently exists to ratify it.</p>
+          </div>
+          <div class="card">
+            <h3>Not a claim of existing institutions</h3>
+            <p>No Patriarch, council, judiciary, department, moderation body, or treasury is operational. These are proposed structures.</p>
+          </div>
+          <div class="card">
+            <h3>Not legal advice</h3>
+            <p>The project has no selected legal form or jurisdiction. Nothing on this page creates legal rights, obligations, or a relationship with any state.</p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button--primary" href="documents/constitution-working-draft.html">Read the full working draft</a>
+          <a class="button button--ghost" href="documents.html">All documents</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">A Digital Society</p>
+        <p>A voluntary, strictly online community project. No official name has been chosen. “A Digital Society” is a descriptive placeholder.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="governance.html">Governance</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="participation.html">Follow</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Status</p>
+        <p>Founder-led concept. Not launched. Constitution unratified. No membership body, services, or territory.</p>
+        <p>No tracking. No accounts. No payments.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>2026 · Draft public presence</p>
+      <p>Documents are working drafts, not ratified law.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
